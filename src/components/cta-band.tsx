@@ -22,7 +22,7 @@ export function CtaBand({
           <h2 className="mt-3 max-w-[17ch] text-[clamp(2rem,4vw,3.4rem)] font-medium leading-[0.98] tracking-[-0.05em]">
             {title}
           </h2>
-          <p className="mt-3 max-w-[56ch] text-[13px] leading-relaxed text-quiet">
+          <p className="mt-3 max-w-[56ch] text-[15px] leading-relaxed text-quiet">
             {text}
           </p>
           <p className="mt-4 font-mono text-[9.5px] uppercase tracking-[0.12em] text-quiet">

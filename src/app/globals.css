@@ -307,20 +307,20 @@
 
   .meta {
     font-family: var(--font-mono-stack);
-    font-size: 10.5px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.16em;
-    line-height: 1.2;
+    letter-spacing: 0.14em;
+    line-height: 1.25;
     text-transform: uppercase;
     color: var(--color-muted);
   }
 
   .meta-strong {
     font-family: var(--font-mono-stack);
-    font-size: 10.5px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.16em;
-    line-height: 1.2;
+    letter-spacing: 0.14em;
+    line-height: 1.25;
     text-transform: uppercase;
     color: var(--color-primary-text);
   }
@@ -445,8 +445,8 @@
     border-radius: 999px;
     background: transparent;
     font-family: var(--font-mono-stack);
-    font-size: 10px;
-    letter-spacing: 0.1em;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--color-muted);
     white-space: nowrap;
@@ -471,8 +471,8 @@
     display: block;
     margin-bottom: 0.45rem;
     font-family: var(--font-mono-stack);
-    font-size: 10px;
-    letter-spacing: 0.13em;
+    font-size: 12px;
+    letter-spacing: 0.11em;
     text-transform: uppercase;
     color: var(--color-muted);
   }
@@ -670,7 +670,7 @@
   .sub-menu-label {
     padding: 0 0.8rem;
     font-family: var(--font-mono-stack);
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;

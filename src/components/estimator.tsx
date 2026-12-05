@@ -228,7 +228,7 @@ export function Estimator({ compact = false }: { compact?: boolean }) {
                       onChange={() => setDeadline(option.id)}
                       className="sr-only"
                     />
-                    <span className="block text-[11px] font-medium sm:text-[11.5px]">
+                    <span className="block text-[12.5px] font-medium sm:text-[13px]">
                       {option.label}
                     </span>
                     <span
@@ -265,7 +265,7 @@ export function Estimator({ compact = false }: { compact?: boolean }) {
                       >
                         <PiCheckCircle className="h-3 w-3" />
                       </span>
-                      <span className="text-[12px]">{option.label}</span>
+                      <span className="text-[13px]">{option.label}</span>
                     </span>
                     <span className="font-mono text-[9.5px] text-quiet">
                       {formatPriceRange(option.low, option.high)}
@@ -286,7 +286,7 @@ export function Estimator({ compact = false }: { compact?: boolean }) {
         <div className="flex flex-col justify-between bg-[#0b0b0b] p-5 text-white sm:p-7">
           <div>
             <div className="flex items-center justify-between border-b border-white/15 pb-3">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/60">
+              <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-white/60">
                 Indicative range
               </p>
               <span className="font-mono text-[9px] uppercase tracking-[0.12em] text-accent">
@@ -300,7 +300,7 @@ export function Estimator({ compact = false }: { compact?: boolean }) {
             >
               {formatPriceRange(estimate.low, estimate.high)}
             </p>
-            <p className="mt-2 text-[11px] uppercase tracking-[0.14em] text-white/60">
+            <p className="mt-2 text-[12px] uppercase tracking-[0.14em] text-white/60">
               USD · {deadlineOption.label.toLowerCase()} timeline
             </p>
 

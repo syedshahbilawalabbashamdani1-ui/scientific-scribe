@@ -54,11 +54,10 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
             type="button"
             onClick={() => setActivePillar("all")}
             aria-pressed={activePillar === "all"}
-            className={`shrink-0 rounded-full border px-3.5 py-2 text-[11px] font-medium transition-colors ${
-              activePillar === "all"
-                ? "border-ink bg-ink text-page"
-                : "border-line text-quiet hover:border-ink hover:text-ink"
-            }`}
+            className={`shrink-0 rounded-full border px-3.5 py-2 text-[12.5px] font-medium transition-colors ${activePillar === "all"
+              ? "border-ink bg-ink text-page"
+              : "border-line text-quiet hover:border-ink hover:text-ink"
+              }`}
           >
             All services
             <span className="ml-1.5 font-mono text-[9px] opacity-60">
@@ -71,11 +70,10 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
               type="button"
               onClick={() => setActivePillar(pillar.slug)}
               aria-pressed={activePillar === pillar.slug}
-              className={`shrink-0 rounded-full border px-3.5 py-2 text-[11px] font-medium transition-colors ${
-                activePillar === pillar.slug
-                  ? "border-ink bg-ink text-page"
-                  : "border-line text-quiet hover:border-ink hover:text-ink"
-              }`}
+              className={`shrink-0 rounded-full border px-3.5 py-2 text-[12.5px] font-medium transition-colors ${activePillar === pillar.slug
+                ? "border-ink bg-ink text-page"
+                : "border-line text-quiet hover:border-ink hover:text-ink"
+                }`}
             >
               {pillar.shortName}
               <span className="ml-1.5 font-mono text-[9px] opacity-60">
@@ -99,7 +97,7 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search 14 services"
-            className="field min-h-[40px] rounded-full pl-9 pr-9 text-[12px]"
+            className="field min-h-[40px] rounded-full pl-9 pr-9 text-[13.5px]"
           />
           {query && (
             <button
@@ -122,7 +120,7 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
       {visiblePillars.length === 0 ? (
         <div className="mt-6 border border-line bg-tint p-8 text-center">
           <p className="text-[16px] font-medium">No service matches that search.</p>
-          <p className="mx-auto mt-2 max-w-[42ch] text-[12px] leading-relaxed text-quiet">
+          <p className="mx-auto mt-2 max-w-[42ch] text-[13.5px] leading-relaxed text-quiet">
             Try a broader term, or start with a scope conversation and we will
             point you to the right service.
           </p>
@@ -162,7 +160,7 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
                 </div>
                 <Link
                   href={`/services/${pillar.slug}`}
-                  className="inline-flex items-center gap-1.5 text-[11px] font-medium hover:text-accent-text"
+                  className="inline-flex items-center gap-1.5 text-[12.5px] font-medium hover:text-accent-text"
                 >
                   Open pillar
                   <PiArrowUpRight className="h-3 w-3" aria-hidden="true" />
@@ -196,7 +194,7 @@ export function ServiceFilter({ pillars }: ServiceFilterProps) {
                         {service.deliverables.length} deliverables
                       </span>
                       <span className="h-px flex-1 bg-line" aria-hidden="true" />
-                      <span className="text-[10px] text-quiet transition-colors group-hover:text-accent-text">
+                      <span className="text-[11.5px] text-quiet transition-colors group-hover:text-accent-text">
                         View scope
                       </span>
                     </div>

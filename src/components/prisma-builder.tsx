@@ -200,13 +200,13 @@ export function PrismaBuilder() {
             )}
           </div>
 
-          <p className="mt-4 flex items-start gap-1.5 text-[10px] leading-relaxed text-quiet">
+          <p className="mt-4 flex items-start gap-1.5 text-[12px] leading-relaxed text-quiet">
             <PiInfo className="mt-[1px] h-3 w-3 shrink-0" aria-hidden="true" />
             This checks the arithmetic only. Follow the current PRISMA statement
             and your review protocol for the final diagram.
           </p>
           {copyState === "failed" && (
-            <p className="mt-2 text-[10px] text-accent-text">
+            <p className="mt-2 text-[12px] text-accent-text">
               Copying was blocked by the browser.
             </p>
           )}

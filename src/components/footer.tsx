@@ -17,18 +17,18 @@ export function Footer() {
           >
             <Logo />
           </Link>
-          <p className="mt-4 max-w-[30ch] text-[13px] leading-relaxed text-quiet">
+          <p className="mt-4 max-w-[30ch] text-[14px] leading-relaxed text-quiet">
             Thoughtful support for the work behind every paper, from the first
             question to the final submission file.
           </p>
           <a
             href={`mailto:${site.email}`}
-            className="mt-5 inline-flex items-center gap-2 py-1 text-[13px] font-medium transition-colors hover:text-accent-text"
+            className="mt-5 inline-flex items-center gap-2 py-1 text-[14px] font-medium transition-colors hover:text-accent-text"
           >
             <PiEnvelopeSimple className="h-4 w-4" aria-hidden="true" />
             {site.email}
           </a>
-          <p className="mt-2 text-[11px] text-quiet">
+          <p className="mt-2 text-[12.5px] text-quiet">
             Replies {site.responseTime}. Documents are confidential by default.
           </p>
         </div>

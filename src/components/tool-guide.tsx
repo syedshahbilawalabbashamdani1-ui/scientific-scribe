@@ -144,7 +144,7 @@ export function ToolGuide() {
             );
           })}
         </div>
-        <p className="px-4 py-2.5 text-[10px] leading-relaxed text-quiet">
+        <p className="px-4 py-2.5 text-[12px] leading-relaxed text-quiet">
           Fit depends on the design, the method, and the team that will
           reproduce the work. These ratings are a starting point, not a rule.
         </p>

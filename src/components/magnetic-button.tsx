@@ -18,7 +18,7 @@ import { useRef, type ComponentPropsWithoutRef, type ReactNode } from "react";
  * - `button` → `<button>` with an optional submit type
  */
 const SPRING = { damping: 25, stiffness: 150 };
-const ALPHA_STRENGTH = 0.5;
+const ALPHA_STRENGTH = 0.25;
 
 export interface MagneticButtonProps
   extends Omit<ComponentPropsWithoutRef<"a">, "href" | "className" | "type"> {

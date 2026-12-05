@@ -130,7 +130,7 @@ export function ServiceMatcher({ compact = false, className }: ServiceMatcherPro
               <button
                 type="button"
                 onClick={reset}
-                className="mb-4 inline-flex items-center gap-1.5 text-[11px] text-quiet transition-colors hover:text-ink"
+                className="mb-4 inline-flex items-center gap-1.5 text-[12.5px] text-quiet transition-colors hover:text-ink"
               >
                 <PiArrowLeft className="h-3 w-3" aria-hidden="true" />
                 Change stage
@@ -186,7 +186,7 @@ export function ServiceMatcher({ compact = false, className }: ServiceMatcherPro
                 <button
                   type="button"
                   onClick={reset}
-                  className="text-[11px] text-quiet transition-colors hover:text-ink"
+                  className="text-[12.5px] text-quiet transition-colors hover:text-ink"
                 >
                   Start again
                 </button>
@@ -221,7 +221,7 @@ export function ServiceMatcher({ compact = false, className }: ServiceMatcherPro
                 </ul>
               </div>
 
-              <p className="mt-3 text-[11px] leading-relaxed text-quiet">
+              <p className="mt-3 text-[12.5px] leading-relaxed text-quiet">
                 {recommendation.note}
               </p>
 

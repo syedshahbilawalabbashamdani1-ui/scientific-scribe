@@ -87,7 +87,7 @@ export function PillarConsole() {
               >
                 {item.number}
               </span>
-              <span className="w-full truncate text-[10px] font-medium leading-tight sm:text-[11.5px]">
+              <span className="w-full truncate text-[11.5px] font-medium leading-tight sm:text-[11.5px]">
                 {item.shortName}
               </span>
             </button>
@@ -117,7 +117,7 @@ export function PillarConsole() {
             <h2 className="mt-3 max-w-[24ch] text-[1.32rem] font-medium leading-[1.12] tracking-[-0.04em]">
               {pillar.name}
             </h2>
-            <p className="mt-2 max-w-[42ch] text-[12px] leading-relaxed text-quiet">
+            <p className="mt-2 max-w-[42ch] text-[13.5px] leading-relaxed text-quiet">
               {pillar.tagline}
             </p>
 
